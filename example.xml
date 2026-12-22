@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu>
+  <item><name>Суп</name><price>180</price></item>
+  <item><name>Чай</name><price>60</price></item>
+</menu>
